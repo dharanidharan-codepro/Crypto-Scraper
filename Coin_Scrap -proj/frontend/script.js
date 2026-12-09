@@ -289,7 +289,7 @@ async function scrapData() {
         setStatus('Offline', 'error');
     } finally {
         scrapBtn.disabled = false;
-        scrapBtn.innerHTML = `${REFRESH_SVG} <span>Scrap</span>`;
+        scrapBtn.innerHTML = `${REFRESH_SVG} <span>Scrape</span>`;
     }
 }
 
